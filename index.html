@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Docker CI/CD Pipeline Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #e2e8f0;
+           margin: 0; padding: 40px 20px; line-height: 1.6; }
+    main { max-width: 640px; margin: 0 auto; }
+    h1 { color: #38bdf8; }
+    li { margin-bottom: 8px; }
+    .badge { display: inline-block; background: #22c55e; color: #052e16;
+             padding: 4px 12px; border-radius: 999px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Docker CI/CD Pipeline Demo</h1>
+    <p><span class="badge">Deployed automatically</span></p>
+    <p>This page is built and deployed by a GitHub Actions pipeline every time code is pushed to <code>main</code>.</p>
+    <h2>Pipeline steps</h2>
+    <ol>
+      <li>Push code to GitHub</li>
+      <li>GitHub Actions builds a Docker image (nginx)</li>
+      <li>A container starts and a smoke test checks the page loads</li>
+      <li>If the test passes, the site deploys to GitHub Pages</li>
+    </ol>
+    <p>Tech: Docker, nginx, GitHub Actions, GitHub Pages</p>
+  </main>
+</body>
+</html>
